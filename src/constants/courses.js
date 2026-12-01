@@ -1,5 +1,5 @@
 import {
-    Eboo, Portfolio, Next, Shop, TopBlog, TopHome, DomainManagement, WeatherApp, nextCrach, movieApp, quizOnline, musicianPortfolio
+    Eboo, Portfolio, Next, Shop, TopBlog, TopHome, DomainManagement, WeatherApp, nextCrach, movieApp, quizOnline, musicianPortfolio,darino,ayahland
 } from "../assets/courses";
 
 export const courses = [
@@ -33,14 +33,22 @@ export const courses = [
         technologies: ["nextjs", "react", "typescript", "tailwind", "zarinpal", "zod", "zustand", "prisma", "responsive"]
     },
 
-
+ {
+        id: 14,
+        title: "    پروژه سایت اپلیکیشن دارینو ",
+        image: darino,
+        link: "https://sjd-bsbri.github.io/darino/",
+        info: ` این پروژه با نکست، ریکت، تایپ اسکریپت و تیلویند نوشته شده و در سایزهای مختلف صفحه نمایش مثل موبایل ، تبلت و لپتاپ به صورت کاملا ریسپانسیو طراحی شده `,
+        technologies: ["nextjs", "react", "typescript", "tailwind", "html", "css", "responsive"]
+    },
+   
     {
-        id: 5,
-        title: "پروژه صفحه اصلی سایت تاپ لرن",
-        image: TopHome,
-        link: "https://sjd-bsbri.github.io/toplearn-home/",
-        info: ` این پروژه با ریکت و تیلویند نوشته شده و در سایزهای مختلف صفحه نمایش مثل موبایل ، تبلت و لپتاپ  به صورت کاملا ریسپانسیو طراحی شده`,
-        technologies: ["react", "tailwind", "html", "css", "responsive"]
+        id: 13,
+        title: "    پروژه  سایت اپلیکیشن آیه‌لند ",
+        image: ayahland,
+        link: "https://sjd-bsbri.github.io/ayahland/",
+        info: ` این پروژه با نکست، ریکت، تایپ اسکریپت و تیلویند نوشته شده و در سایزهای مختلف صفحه نمایش مثل موبایل ، تبلت و لپتاپ به صورت کاملا ریسپانسیو طراحی شده `,
+        technologies: ["nextjs", "react", "typescript", "tailwind", "html", "css", "responsive"]
     },
 
     {
@@ -52,6 +60,18 @@ export const courses = [
         technologies: ["nextjs", "react", "typescript", "tailwind", "html", "css", "responsive"]
     },
 
+     {
+        id: 5,
+        title: "پروژه صفحه اصلی سایت تاپ لرن",
+        image: TopHome,
+        link: "https://sjd-bsbri.github.io/toplearn-home/",
+        info: ` این پروژه با ریکت و تیلویند نوشته شده و در سایزهای مختلف صفحه نمایش مثل موبایل ، تبلت و لپتاپ  به صورت کاملا ریسپانسیو طراحی شده`,
+        technologies: ["react", "tailwind", "html", "css", "responsive"]
+    },
+
+    
+    
+
     {
         id: 9,
         title: "پروژه  تیچینگ مدیا ",
@@ -60,6 +80,8 @@ export const courses = [
         info: ` این پروژه با نکست و ریکت نوشته شده و در سایزهای مختلف صفحه نمایش مثل موبایل ، تبلت و لپتاپ به صورت کاملا ریسپانسیو طراحی شده`,
         technologies: ["nextjs", "react", "html", "css", "responsive"]
     },
+
+     
     {
         id: 6,
         title: "    پروژه سایت ایبو ",
